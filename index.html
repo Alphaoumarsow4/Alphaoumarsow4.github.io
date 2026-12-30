@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpha Oumar Sow</title>
+<style>
+  :root{
+    --bg:#0e1116; --panel:#161b22; --line:#262d36;
+    --txt:#e6eaf0; --muted:#9aa4b2; --accent:#4cc9b0; --accent2:#6fb1ff;
+    --mono:ui-monospace,"SFMono-Regular","JetBrains Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+  nav{border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .brand{font-weight:700;letter-spacing:-.3px}
+  .navlinks{display:flex;gap:24px;font-size:.92rem}
+  .navlinks a{color:var(--muted)}
+  .navlinks a:hover{color:var(--txt);text-decoration:none}
+  @media(max-width:600px){.navlinks{display:none}}
+
+  header{padding:72px 0 56px}
+  header .hi{color:var(--accent);font-family:var(--mono);font-size:.9rem;margin-bottom:14px}
+  h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;font-weight:700;letter-spacing:-.8px;max-width:16ch}
+  header p{margin-top:22px;font-size:1.12rem;color:var(--muted);max-width:60ch}
+  .cta{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{font-size:.92rem;padding:10px 18px;border-radius:7px;border:1px solid var(--line);color:var(--txt);transition:border-color .15s}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  .btn.solid{background:var(--accent);color:#07241f;border-color:var(--accent);font-weight:600}
+
+  section{padding:52px 0;border-top:1px solid var(--line)}
+  .label{font-family:var(--mono);font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:18px}
+  h2{font-size:1.5rem;font-weight:700;letter-spacing:-.4px;margin-bottom:18px}
+  .prose{color:var(--muted);font-size:1.05rem;max-width:64ch}
+  .prose strong{color:var(--txt);font-weight:600}
+
+  .projects{display:flex;flex-direction:column;gap:16px}
+  .proj{border:1px solid var(--line);border-radius:10px;padding:22px;background:var(--panel)}
+  .proj:hover{border-color:#34404d}
+  .proj .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .proj h3{font-size:1.15rem}
+  .proj .kind{font-family:var(--mono);font-size:.74rem;color:var(--accent);white-space:nowrap}
+  .proj p{color:var(--muted);font-size:.96rem;margin-top:8px;max-width:68ch}
+  .proj .foot{margin-top:14px;font-size:.88rem;display:flex;gap:18px;flex-wrap:wrap}
+  .proj .note{color:var(--muted);font-family:var(--mono);font-size:.82rem}
+
+  .skills{display:grid;grid-template-columns:120px 1fr;gap:14px 24px;font-size:.96rem}
+  .skills dt{font-family:var(--mono);color:var(--accent);font-size:.84rem;padding-top:2px}
+  .skills dd{color:var(--txt)}
+  @media(max-width:520px){.skills{grid-template-columns:1fr;gap:4px 0}.skills dd{margin-bottom:10px;color:var(--muted)}}
+
+  .xp{display:flex;flex-direction:column;gap:20px}
+  .xp .row{display:grid;grid-template-columns:130px 1fr;gap:18px}
+  @media(max-width:520px){.xp .row{grid-template-columns:1fr;gap:3px}}
+  .xp .when{font-family:var(--mono);font-size:.82rem;color:var(--muted);padding-top:3px}
+  .xp .what strong{font-weight:600}
+  .xp .what p{color:var(--muted);font-size:.93rem}
+
+  footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Alpha Oumar Sow</div>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#path">Path</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <p class="hi">Cybersecurity + IT, Based in New York</p>
+    <h1>I like figuring out how systems break, and how to keep them from breaking.</h1>
+    <p>I'm studying IT and cybersecurity at Northeastern, I run a small web and IT studio on the side, and I spend my free time in a home lab learning the offensive side so I understand the defensive one.</p>
+    <div class="cta">
+      <a class="btn solid" href="#work">See what I've built</a>
+      <a class="btn" href="https://github.com/Alphaoumarsow4" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/alpha-oumar-sow-863694330" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="label">About</div>
+    <p class="prose">I'm working toward a career in cybersecurity. Right now that means a <strong>bachelor's in IT/cybersecurity</strong> at Northeastern, studying for my <strong>CompTIA Network+</strong>, and teaching myself <strong>C++ and assembly</strong> so I actually understand what's happening under the hood. On the side I run my own studio and build real things for real clients. Longer term I want to get a master's in AI and cybersecurity and work on defending the systems people depend on.</p>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="label">Work</div>
+    <h2>Things I've built</h2>
+    <div class="projects">
+
+      <div class="proj">
+        <div class="top">
+          <h3>Metasploitable 2 Penetration Test</h3>
+          <span class="kind">offensive security</span>
+        </div>
+        <p>I built an isolated Kali and Metasploitable lab, mapped the attack surface with Nmap, and got root two different ways: the vsftpd 2.3.4 backdoor and an open bind shell. Then I wrote it up properly, with the fixes each finding needs.</p>
+        <div class="foot">
+          <span class="note">2 root shells, no credentials</span>
+          <a href="https://github.com/Alphaoumarsow4/Alpha-s-/tree/main/metasploitable-pentest" target="_blank" rel="noopener">Read the write-up</a>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="top">
+          <h3>Spam &amp; Phishing Email Detector</h3>
+          <span class="kind">machine learning</span>
+        </div>
+        <p>A classifier that flags malicious email and still holds up when the text is deliberately disguised. I trained and tested it on a labeled corpus and wrote honestly about where it falls short.</p>
+        <div class="foot">
+          <span class="note">99.07% accuracy, 100% recall</span>
+          <a href="https://github.com/Alphaoumarsow4/Alpha-s-/tree/main/spam-email-detector" target="_blank" rel="noopener">View code</a>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="top">
+          <h3>Network Intrusion Detection</h3>
+          <span class="kind">machine learning</span>
+        </div>
+        <p>A random-forest model that tells normal traffic apart from attacks on the NSL-KDD dataset. The README is upfront about why testing on same-source data makes the score look better than it would in the wild.</p>
+        <div class="foot">
+          <span class="note">99.90% on 25k connections</span>
+          <a href="https://github.com/Alphaoumarsow4/Alpha-s-/tree/main/network-intrusion-detection" target="_blank" rel="noopener">View code</a>
+        </div>
+      </div>
+
+      <div class="proj">
+        <div class="top">
+          <h3>AlphaTechForge</h3>
+          <span class="kind">web, my own business</span>
+        </div>
+        <p>My web and IT studio. I built the site end to end, including online quoting and card payments, and I handle the design, the backend, and the security myself while serving real local clients.</p>
+        <div class="foot">
+          <span class="note">founder, shipping to clients</span>
+          <a href="https://alphatechforge.com" target="_blank" rel="noopener">Visit the site</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="label">Skills</div>
+    <h2>What I work with</h2>
+    <dl class="skills">
+      <dt>Security</dt>
+      <dd>Kali Linux, Nmap, Metasploit, Wireshark, penetration testing, network security</dd>
+      <dt>Code</dt>
+      <dd>Python, Rust, C++, Java, HTML/CSS</dd>
+      <dt>Platforms</dt>
+      <dd>Linux, VirtualBox, Git &amp; GitHub, Cloudflare, Microsoft 365</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="label">Path</div>
+    <h2>How I got here</h2>
+    <div class="xp">
+      <div class="row">
+        <div class="when">2024 – 2028</div>
+        <div class="what">
+          <strong>B.S. in IT / Cybersecurity, Northeastern University</strong>
+          <p>Studying network security and Active Directory, with a lot of my own lab and project work alongside the coursework.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2026 – now</div>
+        <div class="what">
+          <strong>Founder, AlphaTechForge</strong>
+          <p>Started my own web and IT studio and run it end to end, from first client contact through delivery and payment.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2022 – 2025</div>
+        <div class="what">
+          <strong>Clerk, USPS</strong>
+          <p>Reliable, detail-heavy work in a fast environment while studying full time.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2021 – 2024</div>
+        <div class="what">
+          <strong>IT troubleshooting, Brooklyn International High School</strong>
+          <p>Fixed laptops and hardware for students and staff as a student. This is where the whole thing started.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="label">Contact</div>
+    <h2>Get in touch</h2>
+    <p class="prose">I'm open to internships, co-ops, and security roles. LinkedIn is the quickest way to reach me, and GitHub is where I keep my work.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://www.linkedin.com/in/alpha-oumar-sow-863694330" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/Alphaoumarsow4" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Alpha Oumar Sow, New York &nbsp;·&nbsp; <span id="yr">2026</span></div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
